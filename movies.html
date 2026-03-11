@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Movies – CinePortal</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="page-body">
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg cinema-nav">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">🎬 CinePortal</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html" data-page="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="movies.html" data-page="movies.html">Movies</a></li>
+        <li class="nav-item"><a class="nav-link" href="actors.html" data-page="actors.html">Actors</a></li>
+        <li class="nav-item"><a class="nav-link" href="reviews.html" data-page="reviews.html">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="booking.html" data-page="booking.html">Book Tickets</a></li>
+        <li class="nav-item"><a class="nav-link" href="team.html" data-page="team.html">About</a></li>
+      </ul>
+      <button class="btn-login nav-link" data-bs-toggle="modal" data-bs-target="#loginModal">🔑 Login</button>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="container">
+    <div class="s-label mb-2">🎬 Browse</div>
+    <h1 class="s-title">Movie Catalogue</h1>
+    <p class="s-desc mx-auto" style="max-width:500px;">Discover the latest blockbusters, classics, and upcoming releases from Bollywood and beyond.</p>
+  </div>
+</div>
+
+<!-- MOVIES -->
+<section class="cine-section">
+  <div class="container">
+    <!-- Filter Bar -->
+    <div class="filter-bar reveal">
+      <button class="genre-filter-btn filter-btn active" data-genre="All">All</button>
+      <button class="genre-filter-btn filter-btn" data-genre="Action">Action</button>
+      <button class="genre-filter-btn filter-btn" data-genre="Drama">Drama</button>
+      <button class="genre-filter-btn filter-btn" data-genre="Thriller">Thriller</button>
+      <button class="genre-filter-btn filter-btn" data-genre="Comedy">Comedy</button>
+      <button class="genre-filter-btn filter-btn" data-genre="Romance">Romance</button>
+      <button class="genre-filter-btn filter-btn" data-genre="Sci-Fi">Sci-Fi</button>
+    </div>
+    <div class="row g-4" id="moviesGrid">
+      <!-- Action -->
+      <div class="col-6 col-md-4 col-lg-3 movie-item reveal" data-genre="Action">
+        <div class="movie-card">
+          <div class="movie-poster"><div class="poster-bg" style="background:linear-gradient(135deg,#1a0030,#6600cc);">🦸</div><div class="movie-rating-badge">⭐ 8.4</div><span class="movie-genre-badge">Action</span></div>
+          <div class="movie-card-body"><h5>Pathaan</h5><p>2023 · 2h 26m · Hindi</p><div class="star-rating">★★★★★</div><a href="booking.html" class="btn-view">Book Now</a></div>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 movie-item reveal" data-genre="Action">
+        <div class="movie-card">
+          <div class="movie-poster"><div class="poster-bg" style="background:linear-gradient(135deg,#1a0010,#990022);">✈️</div><div class="movie-rating-badge">⭐ 8.2</div><span class="movie-genre-badge">Action</span></div>
+          <div class="movie-card-body"><h5>Fighter</h5><p>2024 · 2h 46m · Hindi</p><div class="star-rating">★★★★★</div><a href="booking.html" class="btn-view">Book Now</a></div>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 movie-item reveal" data-genre="Action">
+        <div class="movie-card">
+          <div class="movie-poster"><div class="poster-bg" style="background:linear-gradient(135deg,#001a33,#003399);">🌊</div><div class="movie-rating-badge">⭐ 7.7</div><span class="movie-genre-badge">Action</span></div>
+          <div class="movie-card-body"><h5>Tiger 3</h5><p>2023 · 2h 26m · Hindi</p><div class="star-rating">★★★★☆</div><a href="booking.html" class="btn-view">Book Now</a></div>
+        </div>
+      </div>
+      <!-- Drama -->
+      <div class="col-6 col-md-4 col-lg-3 movie-item reveal" data-genre="Drama">
+        <div class="movie-card">
+          <div class="movie-poster"><div class="poster-bg" style="background:linear-gradient(135deg,#000d1a,#005fa3);">⚡</div><div class="movie-rating-badge">⭐ 8.1</div><span class="movie-genre-badge">Drama</span></div>
+          <div class="movie-card-body"><h5>Jawan</h5><p>2023 · 2h 49m · Hindi</p><div class="star-rating">★★★★★</div><a href="booking.html" class="btn-view">Book Now</a></div>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 movie-item reveal" data-genre="Drama">
+        <div class="movie-card">
+          <div class="movie-poster"><div class="poster-bg" style="background:linear-gradient(135deg,#1a0d00,#8b4513);">🌅</div><div class="movie-rating-badge">⭐ 8.6</div><span class="movie-genre-badge">Drama</span></div>
+          <div class="movie-card-body"><h5>12th Fail</h5><p>2023 · 2h 27m · Hindi</p><div class="star-rating">★★★★★</div><a href="booking.html" class="btn-view">Book Now</a></div>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 movie-item reveal" data-genre="Drama">
+        <div class="movie-card">
+          <div class="movie-poster"><div class="poster-bg" style="background:linear-gradient(135deg,#0d001a,#440066);">🎭</div><div class="movie-rating-badge">⭐ 7.5</div><span class="movie-genre-badge">Drama</span></div>
+          <div class="movie-card-body"><h5>Sam Bahadur</h5><p>2023 · 2h 27m · Hindi</p><div class="star-rating">★★★★☆</div><a href="booking.html" class="btn-view">Book Now</a></div>
+        </div>
+      </div>
+      <!-- Thriller -->
+      <div class="col-6 col-md-4 col-lg-3 movie-item reveal" data-genre="Thriller">
+        <div class="movie-card">
+          <div class="movie-poster"><div class="poster-bg" style="background:linear-gradient(135deg,#1a1a00,#ccaa00);">🐯</div><div class="movie-rating-badge">⭐ 7.9</div><span class="movie-genre-badge">Thriller</span></div>
+          <div class="movie-card-body"><h5>Animal</h5><p>2023 · 3h 21m · Hindi</p><div class="star-rating">★★★★☆</div><a href="booking.html" class="btn-view">Book Now</a></div>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 movie-item reveal" data-genre="Thriller">
+        <div class="movie-card">
+          <div class="movie-poster"><div class="poster-bg" style="background:linear-gradient(135deg,#001a1a,#006666);">🔍</div><div class="movie-rating-badge">⭐ 8.0</div><span class="movie-genre-badge">Thriller</span></div>
+          <div class="movie-card-body"><h5>Sector 36</h5><p>2024 · 2h 0m · Hindi</p><div class="star-rating">★★★★☆</div><a href="booking.html" class="btn-view">Book Now</a></div>
+        </div>
+      </div>
+      <!-- Comedy -->
+      <div class="col-6 col-md-4 col-lg-3 movie-item reveal" data-genre="Comedy">
+        <div class="movie-card">
+          <div class="movie-poster"><div class="poster-bg" style="background:linear-gradient(135deg,#001a00,#00aa44);">🚂</div><div class="movie-rating-badge">⭐ 7.8</div><span class="movie-genre-badge">Comedy</span></div>
+          <div class="movie-card-body"><h5>Dunki</h5><p>2023 · 2h 41m · Hindi</p><div class="star-rating">★★★★☆</div><a href="booking.html" class="btn-view">Book Now</a></div>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 movie-item reveal" data-genre="Comedy">
+        <div class="movie-card">
+          <div class="movie-poster"><div class="poster-bg" style="background:linear-gradient(135deg,#1a0d1a,#774477);">👻</div><div class="movie-rating-badge">⭐ 7.4</div><span class="movie-genre-badge">Comedy</span></div>
+          <div class="movie-card-body"><h5>Stree 2</h5><p>2024 · 2h 16m · Hindi</p><div class="star-rating">★★★★☆</div><a href="booking.html" class="btn-view">Book Now</a></div>
+        </div>
+      </div>
+      <!-- Romance -->
+      <div class="col-6 col-md-4 col-lg-3 movie-item reveal" data-genre="Romance">
+        <div class="movie-card">
+          <div class="movie-poster"><div class="poster-bg" style="background:linear-gradient(135deg,#1a000d,#aa0033);">💕</div><div class="movie-rating-badge">⭐ 7.3</div><span class="movie-genre-badge">Romance</span></div>
+          <div class="movie-card-body"><h5>Rocky Aur Rani</h5><p>2023 · 2h 48m · Hindi</p><div class="star-rating">★★★★☆</div><a href="booking.html" class="btn-view">Book Now</a></div>
+        </div>
+      </div>
+      <!-- Sci-Fi -->
+      <div class="col-6 col-md-4 col-lg-3 movie-item reveal" data-genre="Sci-Fi">
+        <div class="movie-card">
+          <div class="movie-poster"><div class="poster-bg" style="background:linear-gradient(135deg,#001a2e,#0077b6);">🚀</div><div class="movie-rating-badge">⭐ 8.3</div><span class="movie-genre-badge">Sci-Fi</span></div>
+          <div class="movie-card-body"><h5>Kalki 2898 AD</h5><p>2024 · 2h 41m · Telugu</p><div class="star-rating">★★★★★</div><a href="booking.html" class="btn-view">Book Now</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="cine-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4"><div class="footer-brand">🎬 CinePortal</div><p style="color:var(--muted);font-size:0.83rem;line-height:1.7;">Cinema & Film Industry Portal – Your one-stop destination for movies, actors, reviews &amp; ticketing.</p></div>
+      <div class="col-md-4"><div class="footer-title">Quick Links</div><div class="footer-links"><a href="index.html">Home</a><a href="movies.html">Movies</a><a href="actors.html">Actors</a><a href="reviews.html">Reviews</a><a href="booking.html">Book Tickets</a></div></div>
+      <div class="col-md-4"><div class="footer-title">Genres</div><div class="footer-links"><a href="movies.html">Action · Drama · Thriller</a><a href="movies.html">Comedy · Romance · Sci-Fi</a><a href="movies.html">Horror · Biography</a></div></div>
+    </div>
+    <div class="footer-bottom"><span>© 2024 CinePortal · College Project</span><span>HTML · CSS · Bootstrap · JavaScript · JSP · MySQL</span></div>
+  </div>
+</footer>
+
+<!-- LOGIN MODAL -->
+<div class="modal fade" id="loginModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered" style="max-width:440px;">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title">🎬 CinePortal Account</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body p-4">
+        <ul class="nav modal-tabs mb-3">
+          <li class="nav-item"><a class="nav-link active" data-bs-toggle="tab" href="#loginTab">Login</a></li>
+          <li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#registerTab">Register</a></li>
+        </ul>
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="loginTab">
+            <div class="alert-cine" id="loginError"></div>
+            <div id="loginSuccess" style="display:none;background:rgba(33,208,122,0.1);border:1px solid rgba(33,208,122,0.3);border-radius:10px;padding:1rem;text-align:center;color:#21d07a;font-weight:600;">✅ Login successful!</div>
+            <form id="loginForm" class="cine-form">
+              <div class="mb-3"><label>Email</label><input type="email" id="loginEmail" class="form-control" placeholder="you@example.com"/></div>
+              <div class="mb-3"><label>Password</label><input type="password" id="loginPassword" class="form-control" placeholder="••••••••"/></div>
+              <button type="submit" class="btn-submit">🔑 Login</button>
+            </form>
+          </div>
+          <div class="tab-pane fade" id="registerTab">
+            <div class="alert-cine" id="regError"></div>
+            <div id="regSuccess" style="display:none;background:rgba(33,208,122,0.1);border:1px solid rgba(33,208,122,0.3);border-radius:10px;padding:1rem;text-align:center;color:#21d07a;font-weight:600;">✅ Registered!</div>
+            <form id="registerForm" class="cine-form">
+              <div class="mb-3"><label>Name</label><input type="text" id="regName" class="form-control" placeholder="Your Name"/></div>
+              <div class="mb-3"><label>Email</label><input type="email" id="regEmail" class="form-control" placeholder="you@example.com"/></div>
+              <div class="mb-3"><label>Password</label><input type="password" id="regPassword" class="form-control" placeholder="Min 6 chars"/></div>
+              <button type="submit" class="btn-submit">Create Account</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

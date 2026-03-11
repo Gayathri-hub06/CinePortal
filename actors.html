@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Actors – CinePortal</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="page-body">
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg cinema-nav">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">🎬 CinePortal</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html" data-page="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="movies.html" data-page="movies.html">Movies</a></li>
+        <li class="nav-item"><a class="nav-link" href="actors.html" data-page="actors.html">Actors</a></li>
+        <li class="nav-item"><a class="nav-link" href="reviews.html" data-page="reviews.html">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="booking.html" data-page="booking.html">Book Tickets</a></li>
+        <li class="nav-item"><a class="nav-link" href="team.html" data-page="team.html">About</a></li>
+      </ul>
+      <button class="btn-login nav-link" data-bs-toggle="modal" data-bs-target="#loginModal">🔑 Login</button>
+    </div>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <div class="s-label mb-2">🎭 Stars</div>
+    <h1 class="s-title">Actors &amp; Cast</h1>
+    <p class="s-desc mx-auto" style="max-width:500px;">Explore profiles of your favorite Bollywood and Hollywood stars.</p>
+  </div>
+</div>
+
+<section class="cine-section">
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <div class="actor-card">
+          <div class="actor-avatar" style="background:linear-gradient(135deg,#e50914,#ff6b35);">🦸</div>
+          <h5>Shah Rukh Khan</h5>
+          <div class="actor-role">Lead Actor</div>
+          <p>Bollywood's biggest superstar with over 80 films. Known for iconic roles in Dilwale, DDLJ, and Pathaan.</p>
+          <div class="actor-films">
+            <span class="film-tag">Pathaan</span><span class="film-tag">Jawan</span><span class="film-tag">Dunki</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <div class="actor-card">
+          <div class="actor-avatar" style="background:linear-gradient(135deg,#6600cc,#cc0066);">🎭</div>
+          <h5>Ranbir Kapoor</h5>
+          <div class="actor-role">Lead Actor</div>
+          <p>National Award winning actor known for intense performances. Stars in Animal, Brahmastra, and Sanju.</p>
+          <div class="actor-films">
+            <span class="film-tag">Animal</span><span class="film-tag">Brahmastra</span><span class="film-tag">Sanju</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <div class="actor-card">
+          <div class="actor-avatar" style="background:linear-gradient(135deg,#003399,#0066cc);">⚡</div>
+          <h5>Ranveer Singh</h5>
+          <div class="actor-role">Lead Actor</div>
+          <p>High-energy performer known for vibrant characters. Starred in Gully Boy, 83, and Padmaavat.</p>
+          <div class="actor-films">
+            <span class="film-tag">Gully Boy</span><span class="film-tag">83</span><span class="film-tag">Padmaavat</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <div class="actor-card">
+          <div class="actor-avatar" style="background:linear-gradient(135deg,#ff6b35,#e50914);">🌟</div>
+          <h5>Deepika Padukone</h5>
+          <div class="actor-role">Lead Actress</div>
+          <p>One of India's highest-paid actresses. Known for Pathaan, Om Shanti Om, and Piku.</p>
+          <div class="actor-films">
+            <span class="film-tag">Pathaan</span><span class="film-tag">Fighter</span><span class="film-tag">Piku</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <div class="actor-card">
+          <div class="actor-avatar" style="background:linear-gradient(135deg,#004400,#00aa44);">🏆</div>
+          <h5>Alia Bhatt</h5>
+          <div class="actor-role">Lead Actress</div>
+          <p>Award-winning actress who rose to fame with Student of the Year. Known for Gangubai and Brahmastra.</p>
+          <div class="actor-films">
+            <span class="film-tag">Gangubai</span><span class="film-tag">Brahmastra</span><span class="film-tag">Raazi</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <div class="actor-card">
+          <div class="actor-avatar" style="background:linear-gradient(135deg,#440044,#880088);">🌺</div>
+          <h5>Shraddha Kapoor</h5>
+          <div class="actor-role">Lead Actress</div>
+          <p>Versatile actress starring in Stree series, ABCD 2, and Tu Jhoothi Main Makkaar.</p>
+          <div class="actor-films">
+            <span class="film-tag">Stree 2</span><span class="film-tag">Tu Jhoothi</span><span class="film-tag">ABCD 2</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <div class="actor-card">
+          <div class="actor-avatar" style="background:linear-gradient(135deg,#330000,#990000);">🔥</div>
+          <h5>Hrithik Roshan</h5>
+          <div class="actor-role">Lead Actor</div>
+          <p>Bollywood's Greek God known for dance and action. Star of Fighter, War, and Super 30.</p>
+          <div class="actor-films">
+            <span class="film-tag">Fighter</span><span class="film-tag">War</span><span class="film-tag">Super 30</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <div class="actor-card">
+          <div class="actor-avatar" style="background:linear-gradient(135deg,#1a1a00,#888800);">💛</div>
+          <h5>Katrina Kaif</h5>
+          <div class="actor-role">Lead Actress</div>
+          <p>Known for her grace and screen presence. Starred in Tiger franchise, Bharat, and Phone Bhoot.</p>
+          <div class="actor-films">
+            <span class="film-tag">Tiger 3</span><span class="film-tag">Bharat</span><span class="film-tag">Zindagi</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <div class="actor-card">
+          <div class="actor-avatar" style="background:linear-gradient(135deg,#001a33,#004488);">🌊</div>
+          <h5>Salman Khan</h5>
+          <div class="actor-role">Lead Actor</div>
+          <p>Bhai of Bollywood known for Tiger franchise, Bajrangi Bhaijaan, and Dabangg series.</p>
+          <div class="actor-films">
+            <span class="film-tag">Tiger 3</span><span class="film-tag">Pathaan</span><span class="film-tag">Bajrangi</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <div class="actor-card">
+          <div class="actor-avatar" style="background:linear-gradient(135deg,#1a0a00,#884400);">🌄</div>
+          <h5>Vikrant Massey</h5>
+          <div class="actor-role">Lead Actor</div>
+          <p>Critical acclaim for 12th Fail. Known for realistic, grounded performances and strong screen presence.</p>
+          <div class="actor-films">
+            <span class="film-tag">12th Fail</span><span class="film-tag">Gaslight</span><span class="film-tag">Mirzapur</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <div class="actor-card">
+          <div class="actor-avatar" style="background:linear-gradient(135deg,#001a1a,#006655);">💎</div>
+          <h5>Rashmika Mandanna</h5>
+          <div class="actor-role">Lead Actress</div>
+          <p>Pan-India star known for Animal, Pushpa, Sita Ramam. National Crush of India.</p>
+          <div class="actor-films">
+            <span class="film-tag">Animal</span><span class="film-tag">Pushpa</span><span class="film-tag">Sita Ramam</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <div class="actor-card">
+          <div class="actor-avatar" style="background:linear-gradient(135deg,#190019,#6600aa);">🎤</div>
+          <h5>Prabhas</h5>
+          <div class="actor-role">Lead Actor</div>
+          <p>Pan-India megastar famous for Baahubali franchise, Saaho, and Kalki 2898 AD.</p>
+          <div class="actor-films">
+            <span class="film-tag">Kalki 2898</span><span class="film-tag">Baahubali</span><span class="film-tag">Saaho</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="cine-footer">
+  <div class="container">
+    <div class="footer-bottom"><span>© 2024 CinePortal · Cinema &amp; Film Industry Portal</span><span>HTML · Bootstrap · JavaScript · JSP · MySQL</span></div>
+  </div>
+</footer>
+
+<!-- LOGIN MODAL -->
+<div class="modal fade" id="loginModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered" style="max-width:440px;">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title">🎬 CinePortal Account</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body p-4">
+        <form id="loginForm" class="cine-form">
+          <div class="alert-cine" id="loginError"></div>
+          <div id="loginSuccess" style="display:none;background:rgba(33,208,122,0.1);border:1px solid rgba(33,208,122,0.3);border-radius:10px;padding:1rem;text-align:center;color:#21d07a;font-weight:600;">✅ Login successful!</div>
+          <div class="mb-3"><label>Email</label><input type="email" id="loginEmail" class="form-control" placeholder="you@example.com"/></div>
+          <div class="mb-3"><label>Password</label><input type="password" id="loginPassword" class="form-control" placeholder="••••••••"/></div>
+          <button type="submit" class="btn-submit">🔑 Login</button>
+        </form>
+        <div class="alert-cine" id="regError" style="margin-top:0.5rem;"></div>
+        <div id="regSuccess" style="display:none;"></div>
+        <form id="registerForm" class="cine-form" style="display:none;"><input id="regName"/><input id="regEmail"/><input id="regPassword"/></form>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
